@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "ada-assistant",
+  "productName": "ada",
   "version": "0.1.0",
   "identifier": "1234",
   "build": {
@@ -10,7 +10,7 @@
     "withGlobalTauri": true,
     "windows": [
       {
-        "title": "ada-assistant",
+        "title": "ada",
         "width": 800,
         "height": 600
       }

@@ -1,0 +1,16 @@
+{
+  "name": "ada-assistant",
+  "version": "0.1.0",
+  "description": "Assistente pessoal local com IA, indexação, voz e animação (Tauri + Rust + JS)",
+  "main": "src/main.js",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tauri": "^0.15.0"
+  }
+}

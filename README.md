@@ -1,26 +1,7 @@
-# Ada Assistant
+# Tauri + Vanilla
 
-Projeto de assistente pessoal local com IA (Ollama), indexação de PDFs/textos/links em Rust, interface gráfica animada (Tauri), reconhecimento e síntese de voz, overlay e modo sleep.
+This template should help get you started developing with Tauri in vanilla HTML, CSS and Javascript.
 
-## Estrutura Inicial
+## Recommended IDE Setup
 
-- **src-tauri/**: Backend Rust (indexação, integração IA, voz)
-- **src/**: Frontend JS/TS (GUI, animação, overlay)
-- **data/**: PDFs, textos, links
-- **models/**: Modelos IA/TTS/STT
-
-## Funcionalidades
-- Integração com Ollama via API local
-- Indexação eficiente de documentos/textos/links
-- Interface animada sobreposta (overlay)
-- Comando de voz (STT) e resposta falada (TTS)
-- Modo sleep automático
-
-## Como rodar
-1. Instale dependências do Tauri e Rust
-2. Instale o Ollama e baixe o modelo desejado
-3. Rode o projeto via Tauri
-
----
-
-Este README será atualizado conforme o desenvolvimento avança.
+- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
